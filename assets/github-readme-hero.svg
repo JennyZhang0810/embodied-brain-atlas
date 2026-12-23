@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101F30"/><stop offset=".65" stop-color="#1B354B"/><stop offset="1" stop-color="#294D61"/></linearGradient>
+<pattern id="p" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#C3D7DE" stroke-opacity=".10"/></pattern>
+<radialGradient id="r"><stop stop-color="#9BBCC6" stop-opacity=".3"/><stop offset="1" stop-color="#9BBCC6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="560" fill="url(#g)"/><rect width="1600" height="560" fill="url(#p)"/>
+<circle cx="1240" cy="275" r="370" fill="url(#r)"/>
+<g fill="none" stroke="#A8C4CD" stroke-opacity=".45" stroke-width="2">
+<ellipse cx="1240" cy="275" rx="270" ry="115"/><ellipse cx="1240" cy="275" rx="220" ry="85" transform="rotate(32 1240 275)"/><ellipse cx="1240" cy="275" rx="220" ry="85" transform="rotate(-32 1240 275)"/>
+<path d="M960 275H1520M1240 90V460" stroke-opacity=".22"/>
+</g>
+<g fill="#D0E0E3"><circle cx="1240" cy="275" r="8"/><circle cx="1010" cy="275" r="5"/><circle cx="1470" cy="275" r="5"/><circle cx="1240" cy="105" r="5"/><circle cx="1240" cy="445" r="5"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="100" y="115" fill="#AFC4CF" font-size="18" letter-spacing="5">THE OPEN KNOWLEDGE MAP OF EMBODIED AI</text><text x="96" y="250" fill="#F4F1E9" font-size="76" font-weight="700">EMBODIED BRAIN</text><text x="96" y="334" fill="#F4F1E9" font-size="76" font-weight="700">ATLAS</text><path d="M100 380H190" stroke="#AFC4CF" stroke-width="3"/><text x="100" y="430" fill="#D0DCE0" font-size="22">VLA · World Models · Navigation · Manipulation · Agents</text><text x="100" y="470" fill="#9EB5C0" font-size="15" letter-spacing="2">144 RESOURCES / 8 TECHNICAL DOMAINS</text></g>
+</svg>

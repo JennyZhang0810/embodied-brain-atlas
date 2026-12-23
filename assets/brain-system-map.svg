@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500">
+<rect width="1440" height="500" rx="18" fill="#F4F1E9"/>
+<g font-family="Arial, sans-serif" fill="#1C2D40">
+<text x="70" y="72" font-size="15" letter-spacing="4" fill="#6C7C8B">EMBODIED BRAIN ATLAS / SYSTEM MAP</text>
+<text x="70" y="125" font-size="34" font-weight="bold">From perception to action — through a persistent world model</text>
+</g>
+<g stroke="#AAB7C2" stroke-width="2" fill="none">
+<path d="M720 190 V235 M220 235 H1220 M220 235 V275 M520 235 V275 M920 235 V275 M1220 235 V275"/>
+<path d="M220 365 V408 H720 V438 M520 365 V408 M920 365 V408 M1220 365 V408"/>
+</g>
+<g>
+<rect x="540" y="155" width="360" height="64" rx="10" fill="#1B3148"/>
+<text x="720" y="194" text-anchor="middle" fill="#FFFFFF" font-size="20" font-weight="bold">EMBODIED AGENT / HARNESS</text>
+<rect x="80" y="275" width="280" height="90" rx="8" fill="#E2E8EC" stroke="#B8C4CD"/>
+<rect x="380" y="275" width="280" height="90" rx="8" fill="#E2E8EC" stroke="#B8C4CD"/>
+<rect x="780" y="275" width="280" height="90" rx="8" fill="#E2E8EC" stroke="#B8C4CD"/>
+<rect x="1080" y="275" width="280" height="90" rx="8" fill="#E2E8EC" stroke="#B8C4CD"/>
+<g fill="#213C56" font-size="18" font-weight="bold" text-anchor="middle">
+<text x="220" y="311">PERCEPTION</text><text x="220" y="340" font-size="13" font-weight="normal">Grounding · Diagnosis</text>
+<text x="520" y="311">SPATIAL INTELLIGENCE</text><text x="520" y="340" font-size="13" font-weight="normal">Navigation · Memory</text>
+<text x="920" y="311">WORLD MODEL</text><text x="920" y="340" font-size="13" font-weight="normal">Prediction · Dynamics</text>
+<text x="1220" y="311">ACTION</text><text x="1220" y="340" font-size="13" font-weight="normal">Manipulation · Policy</text>
+</g>
+<rect x="390" y="438" width="660" height="44" rx="8" fill="#DCE6EA" stroke="#AABBC6"/>
+<text x="720" y="466" text-anchor="middle" fill="#29445B" font-size="15" font-weight="bold">OBSERVE  →  REASON  →  ACT  →  VERIFY  →  REMEMBER</text>
+</g>
+</svg>
