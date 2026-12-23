@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://jennyzhang0810.github.io/embodied-brain-atlas/">
+    <strong>🌐 Open the Interactive Atlas</strong>
+  </a>
+</p>
+
 <div align="center">
 
 # EMBODIED BRAIN ATLAS
