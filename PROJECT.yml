@@ -1,0 +1,17 @@
+name: Embodied Brain Atlas
+repository_slug: embodied-brain-atlas
+tagline: The Open Knowledge Map of Embodied Intelligence
+description: A curated knowledge map of embodied AI models, world models, spatial intelligence, robot policies, agents, datasets, and evaluation.
+language: en
+secondary_language: zh-CN
+scope: embodied-brain research only
+technical_domains: 8
+catalog_records: 144
+catalog_status: working-index-not-exhaustive
+visual_direction:
+  style: editorial research atlas
+  palette:
+    - warm-ivory
+    - graphite
+    - deep-navy
+    - muted-steel-blue

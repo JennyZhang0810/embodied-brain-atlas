@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use Embodied Brain Atlas, cite this repository and the original resources."
+title: "Embodied Brain Atlas"
+type: software
+abstract: "A curated open knowledge map of embodied intelligence models, world models, spatial intelligence, manipulation, embodied agents, robot data, simulation, and evaluation."
+date-released: 2026-12-23
+version: 0.2.0
+license: CC-BY-4.0

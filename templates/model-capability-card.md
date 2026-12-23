@@ -1,0 +1,21 @@
+# Model / Capability Card
+
+- **Name / version:**
+- **Organization:**
+- **Primary category:**
+- **Model type:** VLM / VLA / WAM / WFM / Agent / Policy / Other
+- **Inputs:**
+- **Outputs:**
+- **Action representation:**
+- **Supported embodiments:**
+- **Training data:**
+- **Training / adaptation method:**
+- **Evaluation benchmarks:**
+- **Real-robot evidence:**
+- **Code / weights / paper:**
+- **License / access:**
+- **Key idea:**
+- **Strengths:**
+- **Limitations:**
+- **Atlas Insight:**
+- **Last verified:**
