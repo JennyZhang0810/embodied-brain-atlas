@@ -14,6 +14,22 @@
   <a href="docs/technology-evolution-map.md">技术演进图谱</a>
 </p>
 
+<div align="center">
+
+# EMBODIED BRAIN ATLAS
+
+### 具身智能大脑全景技术地图｜Embodied AI & Robotics Foundation Models
+
+**系统整理具身智能模型、视觉语言动作模型（VLA）、世界模型、机器人学习、导航、操作、Agent、数据集与评测基准。**
+
+<p>
+  <a href="README.md">English</a> &nbsp;·&nbsp;
+  <a href="docs/taxonomy.md">技术分类</a> &nbsp;·&nbsp;
+  <a href="docs/model-intelligence-matrix.md">模型对比矩阵</a> &nbsp;·&nbsp;
+  <a href="docs/release-timeline.md">项目发布时间线</a> &nbsp;·&nbsp;
+  <a href="docs/technology-evolution-map.md">技术演进图谱</a>
+</p>
+
 </div>
 
 <p align="center">
@@ -55,14 +71,13 @@
 
 ## 精选研究项目
 
-以下项目覆盖机器人基础模型、世界模型、具身导航、机器人操作和 Agent 等方向。完整资源请进入对应技术分类页面。
+以下图片均来自项目官方仓库。尚未找到可核验官方图片的项目暂不展示配图。
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://github.com/alibaba-damo-academy/RynnBrain"><img src="assets/project-covers/rynnbrain-1-1.jpg" alt="RynnBrain 1.1" width="100%"></a><h3><a href="https://github.com/alibaba-damo-academy/RynnBrain">RynnBrain 1.1</a></h3><p>A 2B, 9B, and 122B-A10B embodied foundation-model family with spatiotemporal grounding and physically grounded reasoning; inclu…</p></td><td width="50%" valign="top"><a href="https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI"><img src="assets/project-covers/hy-vla-0-5.jpg" alt="HY-VLA-0.5" width="100%"></a><h3><a href="https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI">HY-VLA-0.5</a></h3><p>Tencent Robotics X VLA built on the HY-Embodied-0.5 MoT backbone, integrating a flow-matching action expert, compact multi-fram…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.lightorigins.cn/news/lightnav-0.5-flash"><img src="assets/project-covers/lightnav-0-5-flash.jpg" alt="LightNav-0.5 Flash" width="100%"></a><h3><a href="https://www.lightorigins.cn/news/lightnav-0.5-flash">LightNav-0.5 Flash</a></h3><p>A 0.8B-parameter lightweight LightNav-0.5 variant designed for on-robot inference. The official release reports around 92% of t…</p></td><td width="50%" valign="top"><a href="https://github.com/NVIDIA/Isaac-GR00T"><img src="assets/project-covers/gr00t-n1-7.jpg" alt="GR00T N1.7" width="100%"></a><h3><a href="https://github.com/NVIDIA/Isaac-GR00T">GR00T N1.7</a></h3><p>A generalist humanoid VLA model that combines a vision-language backbone with a diffusion-transformer action head for continuou…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/thu-ml/Motus"><img src="assets/project-covers/motus.jpg" alt="Motus" width="100%"></a><h3><a href="https://github.com/thu-ml/Motus">Motus</a></h3><p>A unified latent-action world model that learns action-conditioned dynamics and supports robot behavior modeling.</p></td><td width="50%" valign="top"><a href="https://arxiv.org/abs/2505.06111"><img src="assets/project-covers/univla.jpg" alt="UniVLA" width="100%"></a><h3><a href="https://arxiv.org/abs/2505.06111">UniVLA</a></h3><p>A cross-embodiment VLA framework that learns task-centric latent actions from internet-scale video and decodes them into robot-…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://arxiv.org/abs/2609.27612"><img src="assets/project-covers/regenharness.jpg" alt="RegenHarness" width="100%"></a><h3><a href="https://arxiv.org/abs/2609.27612">RegenHarness</a></h3><p>A robot-agent runtime that separates proposal, dispatch, observation, verification, commitment and bounded recovery, with versi…</p></td><td width="50%" valign="top"><a href="https://arxiv.org/abs/2610.20320"><img src="assets/project-covers/tacclaw-infinity.jpg" alt="TacClaw-Infinity" width="100%"></a><h3><a href="https://arxiv.org/abs/2610.20320">TacClaw-Infinity</a></h3><p>A large-scale structured dataset collected with a tactile-enabled UMI-style handheld interface, synchronizing visual observatio…</p></td></tr>
-</table>
+| Project | Official visual |
+|---|---|
+| **[GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T)** | <img src="https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/media/model-architecture.png" alt="GR00T N1.7 official architecture" width="420"> |
+| **[Hy-Embodied-VLM-1.0](https://github.com/Tencent-Hunyuan/HY-Embodied)** | <img src="https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/Hy-Embodied-VLM-1.0/figures/1-teaser.png" alt="Hy-Embodied official teaser" width="420"> |
+
 
 ## 研究工具
 
@@ -81,6 +96,10 @@
 ## GitHub 仓库信息
 
 仓库简介、Topics 和关键词定位见 [GitHub Repository Metadata](GITHUB_REPOSITORY_METADATA.md)。
+
+## 图片来源
+
+各项目配图的原始出处见[官方项目图片来源](docs/image-sources.md)。
 
 ## 参与贡献
 
