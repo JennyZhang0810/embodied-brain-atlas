@@ -14,22 +14,6 @@
   <a href="docs/technology-evolution-map.md">技术演进图谱</a>
 </p>
 
-<div align="center">
-
-# EMBODIED BRAIN ATLAS
-
-### 具身智能大脑全景技术地图｜Embodied AI & Robotics Foundation Models
-
-**系统整理具身智能模型、视觉语言动作模型（VLA）、世界模型、机器人学习、导航、操作、Agent、数据集与评测基准。**
-
-<p>
-  <a href="README.md">English</a> &nbsp;·&nbsp;
-  <a href="docs/taxonomy.md">技术分类</a> &nbsp;·&nbsp;
-  <a href="docs/model-intelligence-matrix.md">模型对比矩阵</a> &nbsp;·&nbsp;
-  <a href="docs/release-timeline.md">项目发布时间线</a> &nbsp;·&nbsp;
-  <a href="docs/technology-evolution-map.md">技术演进图谱</a>
-</p>
-
 </div>
 
 <p align="center">
