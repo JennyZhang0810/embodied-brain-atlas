@@ -61,14 +61,13 @@ Use the Atlas to discover influential projects, compare technical approaches, fo
 
 ## Featured research projects
 
-A selection of projects across robotics foundation models, world models, embodied navigation, manipulation, and agent systems. Browse each technical domain for the full collection.
+The following figures are taken from the official project repositories. Projects without a verified official visual are presented without an image.
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://github.com/alibaba-damo-academy/RynnBrain"><img src="assets/project-covers/rynnbrain-1-1.jpg" alt="RynnBrain 1.1" width="100%"></a><h3><a href="https://github.com/alibaba-damo-academy/RynnBrain">RynnBrain 1.1</a></h3><p>A 2B, 9B, and 122B-A10B embodied foundation-model family with spatiotemporal grounding and physically grounded reasoning; inclu…</p></td><td width="50%" valign="top"><a href="https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI"><img src="assets/project-covers/hy-vla-0-5.jpg" alt="HY-VLA-0.5" width="100%"></a><h3><a href="https://huggingface.co/tencent/Hy-Embodied-0.5-VLA-UMI">HY-VLA-0.5</a></h3><p>Tencent Robotics X VLA built on the HY-Embodied-0.5 MoT backbone, integrating a flow-matching action expert, compact multi-fram…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.lightorigins.cn/news/lightnav-0.5-flash"><img src="assets/project-covers/lightnav-0-5-flash.jpg" alt="LightNav-0.5 Flash" width="100%"></a><h3><a href="https://www.lightorigins.cn/news/lightnav-0.5-flash">LightNav-0.5 Flash</a></h3><p>A 0.8B-parameter lightweight LightNav-0.5 variant designed for on-robot inference. The official release reports around 92% of t…</p></td><td width="50%" valign="top"><a href="https://github.com/NVIDIA/Isaac-GR00T"><img src="assets/project-covers/gr00t-n1-7.jpg" alt="GR00T N1.7" width="100%"></a><h3><a href="https://github.com/NVIDIA/Isaac-GR00T">GR00T N1.7</a></h3><p>A generalist humanoid VLA model that combines a vision-language backbone with a diffusion-transformer action head for continuou…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/thu-ml/Motus"><img src="assets/project-covers/motus.jpg" alt="Motus" width="100%"></a><h3><a href="https://github.com/thu-ml/Motus">Motus</a></h3><p>A unified latent-action world model that learns action-conditioned dynamics and supports robot behavior modeling.</p></td><td width="50%" valign="top"><a href="https://arxiv.org/abs/2505.06111"><img src="assets/project-covers/univla.jpg" alt="UniVLA" width="100%"></a><h3><a href="https://arxiv.org/abs/2505.06111">UniVLA</a></h3><p>A cross-embodiment VLA framework that learns task-centric latent actions from internet-scale video and decodes them into robot-…</p></td></tr>
-<tr><td width="50%" valign="top"><a href="https://arxiv.org/abs/2609.27612"><img src="assets/project-covers/regenharness.jpg" alt="RegenHarness" width="100%"></a><h3><a href="https://arxiv.org/abs/2609.27612">RegenHarness</a></h3><p>A robot-agent runtime that separates proposal, dispatch, observation, verification, commitment and bounded recovery, with versi…</p></td><td width="50%" valign="top"><a href="https://arxiv.org/abs/2610.20320"><img src="assets/project-covers/tacclaw-infinity.jpg" alt="TacClaw-Infinity" width="100%"></a><h3><a href="https://arxiv.org/abs/2610.20320">TacClaw-Infinity</a></h3><p>A large-scale structured dataset collected with a tactile-enabled UMI-style handheld interface, synchronizing visual observatio…</p></td></tr>
-</table>
+| Project | Official visual |
+|---|---|
+| **[GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T)** | <img src="https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/media/model-architecture.png" alt="GR00T N1.7 official architecture" width="420"> |
+| **[Hy-Embodied-VLM-1.0](https://github.com/Tencent-Hunyuan/HY-Embodied)** | <img src="https://raw.githubusercontent.com/Tencent-Hunyuan/HY-Embodied/master/Hy-Embodied-VLM-1.0/figures/1-teaser.png" alt="Hy-Embodied official teaser" width="420"> |
+
 
 ## Research tools
 
@@ -87,6 +86,10 @@ A selection of projects across robotics foundation models, world models, embodie
 ## Repository metadata
 
 See [GitHub Repository Metadata](GITHUB_REPOSITORY_METADATA.md) for the repository description, topics, and search positioning.
+
+## Image sources
+
+See [Official Project Image Sources](docs/image-sources.md) for the original source of each embedded project visual.
 
 ## Contributing
 
